@@ -12,11 +12,7 @@ To implement This Feature a Profile Update form is added in which we can change 
             <div class="form-group">
                 <label for="username">Username:</label>
                 <input type="text" id="username" required disabled>
-            </div>
-            <div class="form-group">
-                <label for="email">Email:</label>
-                <input type="email" id="email" required disabled>
-            </div>
+         
 
             <div class="btn-group">
                 <button type="button" class="btn btn-primary" id="editButton">Edit Profile</button>
