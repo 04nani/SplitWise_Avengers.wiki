@@ -1,5 +1,3 @@
-# Signup Page Implementation Overview
-
 ## Introduction
 
 This document provides an overview of the signup page implementation, focusing on the JavaScript functionality and Appwrite integration. It describes the key methods and their purposes without including specific code snippets.
