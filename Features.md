@@ -4,14 +4,6 @@ Profile Updation Page
  
 To implement This Feature a Profile Update form is added in which we can change the username of the person and also reset password for the account and also  sign out button is implemented to logout from the site.
 
-<body>
-    <div class="container">
-        <h1>Edit Profile</h1>
-        <div id="alertMessage" class="hidden">Changes saved successfully!</div>
-        <form id="profileForm">
-            <div class="form-group">
-                <label for="username">Username:</label>
-                <input type="text" id="username" required disabled>
          
 
             <div class="btn-group">
