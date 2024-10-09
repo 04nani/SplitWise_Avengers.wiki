@@ -121,3 +121,5 @@ To implement This Feature a Profile Update form is added in which we can change 
         }
     </script>
 </body>
+
+This Code is used is to make a form for username and password update and the valdations for the following forms
