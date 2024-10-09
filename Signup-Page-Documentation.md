@@ -72,7 +72,3 @@ The signup page HTML includes:
 For more detailed information on the Appwrite services used, refer to:
 - Appwrite Account API documentation
 - Appwrite Database API documentation
-
----
-
-This overview provides a high-level understanding of the signup page implementation, focusing on the key methods and their purposes in relation to Appwrite integration.
