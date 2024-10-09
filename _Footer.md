@@ -1,0 +1,1 @@
+2024 Splitwise All rights Reserved to Avengers
