@@ -109,21 +109,14 @@ To implement this Feature a expense form is made using Html and to style it CSS.
             }
         }
 
-        function displayCategories(categories) {
-            const categoryList = document.getElementById('categoryList');
-            categoryList.innerHTML = '';
-            categories.forEach(category => {
-                const li = document.createElement('li');
-                li.textContent = category.categoryName;
-                categoryList.appendChild(li);
-            });
-        }
+     
 
-![image](https://github.com/user-attachments/assets/b2d9996d-0314-4c09-9ab5-5592ce298fbc)
 
-![image](https://github.com/user-attachments/assets/656eae56-f09d-45d3-80cb-476653cac606)
+###![image](https://github.com/user-attachments/assets/b2d9996d-0314-4c09-9ab5-5592ce298fbc)
 
-![image](https://github.com/user-attachments/assets/27587af9-e934-498f-bb45-37b96f92150b)
+###![image](https://github.com/user-attachments/assets/656eae56-f09d-45d3-80cb-476653cac606)
+
+###![image](https://github.com/user-attachments/assets/27587af9-e934-498f-bb45-37b96f92150b)
 
 
 
