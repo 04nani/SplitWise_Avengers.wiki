@@ -52,4 +52,5 @@ This document explains the functionalities and methods involved in implementing 
 ## 6. Error Handling
 - Logs any issues with data retrieval or API calls directly to the console.
 - Provides fallback handling if group data cannot be retrieved, ensuring that the UI remains functional and displays a default message.
-<img width="1368" alt="Screenshot 2024-10-10 at 10 17 28 am" src="https://github.com/user-attachments/assets/833e5fbe-7db7-46de-9d46-5cb1e0101876">
+<img width="1348" alt="Screenshot 2024-10-10 at 10 17 41 am" src="https://github.com/user-attachments/assets/e8e6ba00-23ab-4e26-a727-1a02ed360156">
+
