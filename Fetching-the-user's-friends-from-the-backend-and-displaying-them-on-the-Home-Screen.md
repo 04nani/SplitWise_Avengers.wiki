@@ -4,7 +4,7 @@ This document explains the functionalities and methods involved in implementing 
 
 ## 1. Overview of Features
 - **Display Friends List**: Shows the list of friends for the logged-in user.
-- **Friend Status**: Displays the availability of each friend (e.g., accepted, pending).
+- **Friend Status**: Displays the status of each friend (e.g., accepted, pending).
 - **Dynamic UI Updates**: The friends list is dynamically updated based on real-time data fetched from the backend.
 
 ---
@@ -29,7 +29,7 @@ This document explains the functionalities and methods involved in implementing 
 - **Purpose**: Dynamically renders the friends list based on the data retrieved from the database.
 - **Operations**:
   - Clears any existing elements from the friends list (`<ul>` element) before rendering new ones.
-  - Loops through each friend document and creates list items (`<li>`) with their profile picture, name, email, and availability status.
+  - Loops through each friend document and creates list items (`<li>`) with their profile picture, name, email, and status.
   - The status of the friend is indicated by a colored badge (green for "accepted", red for other statuses).
   
 ---
