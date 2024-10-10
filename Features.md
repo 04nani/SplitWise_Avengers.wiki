@@ -45,6 +45,12 @@ To implement This Feature a Profile Update form is added in which we can change 
 
 ![image](https://github.com/user-attachments/assets/dd38711c-4d84-491d-976f-4e3ad50087f4)
 
+![image](https://github.com/user-attachments/assets/6ffc6582-3e2d-423e-bf70-20e8090c2f3e)
+
+![image](https://github.com/user-attachments/assets/afe3a2f4-0cbd-4947-b983-c816df2da60e)
+
+
+
 This Code is used is to make a form for username and password update and the valdations for the following forms.
 
 
