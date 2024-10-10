@@ -186,7 +186,7 @@ const getFriendsData = async () => {
 
       // 66fc9df006e60a5356bc
     });
-  } catch (error) {
+  }catch (error) {
     console.error("Failed to retrieve data:", error);
   }
 };
