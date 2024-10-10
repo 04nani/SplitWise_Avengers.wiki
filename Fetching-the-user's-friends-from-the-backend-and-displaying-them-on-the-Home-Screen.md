@@ -57,3 +57,4 @@ This document explains the functionalities and methods involved in implementing 
 ## 6. Error Handling
 - Logs any issues with data retrieval or API calls directly to the console.
 - Provides fallback handling if user data cannot be retrieved, ensuring that the UI remains functional and displays a default message.
+<img width="1368" alt="Screenshot 2024-10-10 at 10 17 28 am" src="https://github.com/user-attachments/assets/3f449d5d-9c39-47a0-8ee4-708dc669232c">
