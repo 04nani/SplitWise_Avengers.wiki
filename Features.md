@@ -76,14 +76,7 @@ To implement this Feature a expense form is made using Html and to style it CSS.
         const databases = new Appwrite.Databases(client);
         const account = new Appwrite.Account(client);
 
-        const DATABASE_ID = "66f9e43e00253528c7a8";
-        const FRIENDS_COLLECTION_ID = "66fc597e0027848acf57";
-        const USERS_COLLECTION_ID = "66f9e45d002562334094";
-        const ACTIVITIES_COLLECTION_ID = "6702c39100338b173d15";
-        const GROUP_MEMBERS_COLLECTION_ID = "66ffef8e000e9a26e8bf";
-        const TRANSACTION_COLLECTION_ID = "6702d327003c89118e37";
-        const CATEGORY_COLLECTION_ID = "66fc56ec0001a77931b0";
-
+      
         let currentUserId;
         let groupId;
 
@@ -125,5 +118,13 @@ To implement this Feature a expense form is made using Html and to style it CSS.
                 categoryList.appendChild(li);
             });
         }
+
+![image](https://github.com/user-attachments/assets/b2d9996d-0314-4c09-9ab5-5592ce298fbc)
+
+![image](https://github.com/user-attachments/assets/656eae56-f09d-45d3-80cb-476653cac606)
+
+![image](https://github.com/user-attachments/assets/27587af9-e934-498f-bb45-37b96f92150b)
+
+
 
 This Feature defines on how to add, which category and which date the the money is added.
