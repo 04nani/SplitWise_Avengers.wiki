@@ -55,6 +55,9 @@ This document explains the functionalities and methods involved in implementing 
 
 
 
+
+
+
 const getGroups = async () => {
   try {
     const response = await databases.listDocuments(
