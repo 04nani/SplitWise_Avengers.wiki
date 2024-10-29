@@ -19,10 +19,15 @@ The chat interface functionality, styling, and backend integration, along with s
 <img width="608" alt="Screen Shot 2024-10-28 at 7 31 55 PM" src="https://github.com/user-attachments/assets/ac9c6ef7-acb2-4ed1-bfcb-1ae472e3bcf9">
 
 client.subscribe(`databases.database-id.collections.messages-collection-id.documents`, response => {
-    if (response.events.includes('databases.*.create')) {
-        const message = response.payload;
-        displayMessage(message);
-    }
+    
+if (response.events.includes('databases.*.create')) {
+        
+const message = response.payload;
+        
+displayMessage(message);
+    
+}
+
 });
 
 
