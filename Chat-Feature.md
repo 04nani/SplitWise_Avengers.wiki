@@ -1,4 +1,4 @@
-The chat interface functionality, styling, and backend integration, along with suggestions for enhancement. This chat application is designed for real-time communication using Appwrite and provides a smooth, user-friendly interface.
+The chat interface functionality, styling, and backend integration. This chat application is designed for real-time communication using Appwrite and provides a smooth, user-friendly interface.
 
  ``async function fetchFriendDetails(friendId) {``
     
