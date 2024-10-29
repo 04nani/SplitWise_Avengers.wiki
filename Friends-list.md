@@ -12,5 +12,5 @@ Displays the friends list with better UI.
 
 
 Displays the amount owed or amount the user owes along with chat, settle up and the recent expenses with real time updates.
-The amount is color coded based on the who owes the money.If the user owes the money then it is red and vice versa.
+The amount is color coded based on the who owes the money.If the user owes the money then it is red and if it is other way then it is green.
 
