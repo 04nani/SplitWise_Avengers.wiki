@@ -2,7 +2,7 @@ The chat interface functionality, styling, and backend integration, along with s
 
 <img width="608" alt="Screen Shot 2024-10-28 at 7 31 55 PM" src="https://github.com/user-attachments/assets/ac9c6ef7-acb2-4ed1-bfcb-1ae472e3bcf9">
 
-async function fetchFriendDetails(friendId) {
+ async function fetchFriendDetails(friendId) {
     const response = await databases.listDocuments('database-id', 'users-collection-id', [
         Appwrite.Query.equal('accountId', friendId)
     ]);
@@ -11,12 +11,11 @@ async function fetchFriendDetails(friendId) {
     document.getElementById('friendAvatar').textContent = friend.name.charAt(0);
 }
 
-async function sendMessage() {
+ async function sendMessage() {
     const messageInput = document.getElementById('messageInput');
     const content = messageInput.value.trim();
     if (!content) return;
-
-    await databases.createDocument('database-id', 'messages-collection-id', Appwrite.ID.unique(), {
+        await databases.createDocument('database-id', 'messages-collection-id', Appwrite.ID.unique(), {
         content,
         senderId: currentUserId,
         receiverId: friendId
@@ -24,7 +23,7 @@ async function sendMessage() {
     messageInput.value = '';
 }
 
-function displayMessage(message) {
+ function displayMessage(message) {
     const messageWrapper = document.createElement('div');
     messageWrapper.className = `message-wrapper ${message.senderId === currentUserId ? 'message-sent' : 'message-received'}`;
     messageWrapper.innerHTML = `
