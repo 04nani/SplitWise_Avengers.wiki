@@ -8,11 +8,6 @@ A button will be added in the user interface next to pending friend requests, al
 
 Add an Unsend button next to pending friend requests in the user interface. Each button should call unsendFriendRequest with the specific friend request’s ID.
 
-<div class="friend-request" id="friend-request-12345">
-    <span>Friend Request to John Doe</span>
-    <button class="unsend-button" onclick="unsendFriendRequest('12345')">Unsend</button>
-</div>
-
 This function will delete the friend request document in the database.
 
 `document.getElementById(`friend-request-${friendRequestId}`).remove();`
