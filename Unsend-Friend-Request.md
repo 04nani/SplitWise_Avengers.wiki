@@ -15,10 +15,13 @@ Add an Unsend button next to pending friend requests in the user interface. Each
 
 This function will delete the friend request document in the database.
 
-document.getElementById(`friend-request-${friendRequestId}`).remove();
-    } catch (error) {
-        console.error("Error unsending friend request:", error);
-        showError("Failed to unsend friend request. Please try again.");
-    }
-}
+`document.getElementById(`friend-request-${friendRequestId}`).remove();`
+    `} `
+`catch (error) {`
+        
+`console.error("Error unsending friend request:", error);`
+        
+`showError("Failed to unsend friend request. Please try again.");`
+    `}`
+`}`
 
