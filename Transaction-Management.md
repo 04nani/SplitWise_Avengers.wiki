@@ -10,28 +10,30 @@ This function will query the database to retrieve transaction data between the c
 
 This function will analyze the fetched transactions and determine the net amount owed or lent by the user.
 
-async function calculateAmountOwed() {
-    const transactions = await fetchTransactionsBetweenFriends();
-    let totalAmount = 0;
+```
+async function calculateBalance(expenses, currentUserId, friendId) {
+  let totalBalance = 0;
+  expenses.forEach(expense => {
+    const isPayee = expense.paidById === currentUserId;
 
-    transactions.forEach(transaction => {
-        if (transaction.type === 'owed') {
-            totalAmount += transaction.amount;  // Add if the user owes money
-        } else if (transaction.type === 'lent') {
-            totalAmount -= transaction.amount;  // Subtract if the user lent money
-        }
+    const splits = (expense.splitMembers || "").split('##').map(split => {
+        const [id, amount] = split.split('$$');
+        return { id: id, amount: parseFloat(amount) };
     });
 
-    document.getElementById('amount').textContent = totalAmount.toFixed(2);
+    console.log(splits);
+
+    // Update total balance
+    const split = splits.find(split => split.id === friendId);
+    const splitAmount = split ? split.amount : 0;
+    if (isPayee) {
+        totalBalance -= splitAmount;
+    } else {
+        totalBalance += splitAmount;
+    }
+  });
+  return totalBalance;
 }
+```
 
 This function takes the list of transactions and calculates the net amount based on each transaction’s type and amount.
-
-The totalAmount variable accumulates the net amount.
-
-To ensure the amount is calculated and displayed immediately, you can call calculateAmountOwed() on page load or when initializing this section of the application.
-
-window.addEventListener('load', () => {
-    calculateAmountOwed();
-});
-
