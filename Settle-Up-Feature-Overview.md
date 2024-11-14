@@ -1,5 +1,4 @@
 **Settle Up Feature Overview**
-
 The "Settle Up" feature is designed to allow users to record payments made to settle shared expenses. It provides a user-friendly interface to input and validate the payment amount and updates the system with the relevant transaction details. Below is a detailed explanation of the tasks involved in implementing this feature.
 
 **User Interface (UI) Design**
@@ -46,6 +45,8 @@ Upon confirmation, the settlement is recorded in two collections:
 After successfully recording the settlement:
 - The expense list is updated in real-time to reflect the new balance.
 - The overlay closes automatically, resetting the input field for future use.
+
+<img src="https://github.com/user-attachments/assets/2ed36647-6b47-4823-8941-c754463dfa27" alt="Screenshot 2024-11-12 223618" width="400">
 
  5. Error Handling
 If the system encounters any issues during the settlement process:
