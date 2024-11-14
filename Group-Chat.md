@@ -13,13 +13,21 @@ The chat interface follows a simple, structured layout, with clear sections for 
 A new collection in Appwrite stores all chat messages for group conversations.
 
 function subscribeToMessages() {
-    if (unsubscribe) unsubscribe();
-    unsubscribe = client.subscribe(databases.${DATABASE_ID}.collections.${GROUP_MESSAGES_COLLECTION_ID}.documents, response => {
-        if (response.events.includes('databases.*.create')) {
-            const message = response.payload;
-            if (message.groupId === groupId) displayMessages([message]);
-        }
-    });
+    
+if (unsubscribe) unsubscribe();
+  
+  unsubscribe = client.subscribe(databases.${DATABASE_ID}.collections.${GROUP_MESSAGES_COLLECTION_ID}.documents, response => {
+        
+if (response.events.includes('databases.*.create')) {
+            
+const message = response.payload;
+            
+if (message.groupId === groupId) displayMessages([message]);
+        
+}
+    
+});
+
 }
 
 The subscribeToMessages function enables real-time message updates in the chat interface by leveraging Appwrite’s subscription feature.
